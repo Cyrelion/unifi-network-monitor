@@ -1,0 +1,106 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "UniFi Network Monitor",
+        "description": "Zure UniFi OS Console-ra konektatzen da. Integrazioak tokiko galdeketa periodikoa erabiltzen du eta bere entitateak sortzen ditu; beraz, lehendik duzun YAML paketeak paraleloan exekutatzen jarrai dezake. Aukerako SNMP ezarpenak WAN trafikoaren denbora errealeko kontagailuetarako erabil daitezke. WAN webhookak UniFi Alarm Manager-en gertaerak jaso ditzake.",
+        "data": {
+          "host": "Ostalaria",
+          "username": "Erabiltzaile-izena",
+          "password": "Pasahitza",
+          "site": "Gunea",
+          "site_name": "Gunearen izena",
+          "teleport_prefix": "Teleport IP barrutia edo aurrizkia",
+          "api_key": "Integrazio-APIaren gakoa",
+          "verify_ssl": "Egiaztatu SSL ziurtagiria",
+          "scan_interval": "Eguneratze-tartea, segundotan",
+          "snmp_enabled": "Gaitu SNMP trafikoaren galdeketa",
+          "snmp_host": "SNMP ostalaria",
+          "snmp_community": "SNMP komunitatea",
+          "snmp_port": "SNMP ataka",
+          "snmp_timeout": "SNMP denbora-muga, segundotan",
+          "wan1_rx_oid": "WAN1 RX OID",
+          "wan1_tx_oid": "WAN1 TX OID",
+          "wan2_rx_oid": "WAN2 RX OID",
+          "wan2_tx_oid": "WAN2 TX OID",
+          "webhook_enabled": "Gaitu Alarm Manager-en WAN webhooka",
+          "webhook_local_only": "Onartu tokiko webhook eskaerak soilik",
+          "teleport_client_matchers": "Teleport bezeroen patroiak",
+          "expected_wan_topology": "Espero den WAN topologia"
+        }
+      },
+      "reconfigure": {
+        "title": "Berriro konfiguratu UniFi Network Monitor",
+        "description": "Aldatu UniFi gune honen konexio-ezarpenak. Teleport barrutia, API gakoa, eguneratze-tartea eta SNMP nahiz webhook ezarpenak aldatzeko, integrazioaren aukerak ere erabil ditzakezu.",
+        "data": {
+          "host": "Ostalaria",
+          "username": "Erabiltzaile-izena",
+          "password": "Pasahitza",
+          "site": "Gunea",
+          "site_name": "Gunearen izena",
+          "teleport_prefix": "Teleport IP barrutia edo aurrizkia",
+          "api_key": "Integrazio-APIaren gakoa",
+          "verify_ssl": "Egiaztatu SSL ziurtagiria",
+          "scan_interval": "Eguneratze-tartea, segundotan",
+          "snmp_enabled": "Gaitu SNMP trafikoaren galdeketa",
+          "snmp_host": "SNMP ostalaria",
+          "snmp_community": "SNMP komunitatea",
+          "snmp_port": "SNMP ataka",
+          "snmp_timeout": "SNMP denbora-muga, segundotan",
+          "wan1_rx_oid": "WAN1 RX OID",
+          "wan1_tx_oid": "WAN1 TX OID",
+          "wan2_rx_oid": "WAN2 RX OID",
+          "wan2_tx_oid": "WAN2 TX OID",
+          "webhook_enabled": "Gaitu Alarm Manager-en WAN webhooka",
+          "webhook_local_only": "Onartu tokiko webhook eskaerak soilik",
+          "teleport_client_matchers": "Teleport bezeroen patroiak",
+          "expected_wan_topology": "Espero den WAN topologia"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Berriro autentifikatu UniFi Network Monitor",
+        "description": "Zure UniFi OS Console-rekiko autentifikazioak huts egin du. Sartu zure uneko kredentzialak. Gainerako ezarpenak eta entitateak mantendu egingo dira.",
+        "data": {
+          "username": "Erabiltzaile-izena",
+          "password": "Pasahitza"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Ezin izan da konektatu",
+      "invalid_auth": "Autentifikazio baliogabea",
+      "unknown": "Ustekabeko errorea"
+    },
+    "abort": {
+      "already_configured": "UniFi gune hau dagoeneko konfiguratuta dago",
+      "wrong_site": "Eguneratutako ezarpenak ez dagozkio konfiguratutako UniFi guneari"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "UniFi Network Monitor-en aukerak",
+        "description": "Aukerako ezarpenak. Teleport barrutiak CIDR onartzen du, adibidez 192.168.2.0/24, edo aurrizki soil bat, adibidez 192.168.2. Aukerako SNMP ezarpenak WAN trafikoaren denbora errealeko kontagailuetarako erabil daitezke. WAN webhookaren IDa /api/webhook/{webhook_id} helbidean erabiltzen da. UniFi-k Teleport saioak bezero arrunt gisa soilik erakusten baditu, gehitu hemen izenak, ostalari-izenak, MAC helbideak edo IP zatiak, komaz bereizita.",
+        "data": {
+          "teleport_prefix": "Teleport IP barrutia edo aurrizkia",
+          "api_key": "Integrazio-APIaren gakoa",
+          "scan_interval": "Eguneratze-tartea, segundotan",
+          "snmp_enabled": "Gaitu SNMP trafikoaren galdeketa",
+          "snmp_host": "SNMP ostalaria",
+          "snmp_community": "SNMP komunitatea",
+          "snmp_port": "SNMP ataka",
+          "snmp_timeout": "SNMP denbora-muga, segundotan",
+          "wan1_rx_oid": "WAN1 RX OID",
+          "wan1_tx_oid": "WAN1 TX OID",
+          "wan2_rx_oid": "WAN2 RX OID",
+          "wan2_tx_oid": "WAN2 TX OID",
+          "webhook_enabled": "Gaitu Alarm Manager-en WAN webhooka",
+          "webhook_local_only": "Onartu tokiko webhook eskaerak soilik",
+          "webhook_id": "WAN webhookaren IDa",
+          "teleport_client_matchers": "Teleport bezeroen patroiak",
+          "expected_wan_topology": "Espero den WAN topologia"
+        }
+      }
+    }
+  }
+}
