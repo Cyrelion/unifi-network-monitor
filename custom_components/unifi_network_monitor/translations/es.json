@@ -1,0 +1,106 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "UniFi Network Monitor",
+        "description": "Se conecta a tu UniFi OS Console. La integración usa sondeo local y crea sus propias entidades, por lo que tu paquete YAML existente puede seguir funcionando en paralelo. Los ajustes SNMP opcionales se pueden usar para obtener contadores de tráfico WAN en tiempo real. El webhook WAN puede recibir eventos de UniFi Alarm Manager.",
+        "data": {
+          "host": "Host",
+          "username": "Nombre de usuario",
+          "password": "Contraseña",
+          "site": "Sitio",
+          "site_name": "Nombre del sitio",
+          "teleport_prefix": "Rango o prefijo IP de Teleport",
+          "api_key": "Clave de la API de integración",
+          "verify_ssl": "Verificar el certificado SSL",
+          "scan_interval": "Intervalo de actualización en segundos",
+          "snmp_enabled": "Activar el sondeo de tráfico SNMP",
+          "snmp_host": "Host SNMP",
+          "snmp_community": "Comunidad SNMP",
+          "snmp_port": "Puerto SNMP",
+          "snmp_timeout": "Tiempo de espera de SNMP en segundos",
+          "wan1_rx_oid": "WAN1 RX OID",
+          "wan1_tx_oid": "WAN1 TX OID",
+          "wan2_rx_oid": "WAN2 RX OID",
+          "wan2_tx_oid": "WAN2 TX OID",
+          "webhook_enabled": "Activar el webhook WAN de Alarm Manager",
+          "webhook_local_only": "Aceptar solo solicitudes de webhook locales",
+          "teleport_client_matchers": "Patrones de clientes de Teleport",
+          "expected_wan_topology": "Topología WAN esperada"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurar UniFi Network Monitor",
+        "description": "Cambia los ajustes de conexión de este sitio UniFi. Para el rango de Teleport, la clave de API, el intervalo de actualización y los ajustes de SNMP y webhook, también puedes usar las opciones de la integración.",
+        "data": {
+          "host": "Host",
+          "username": "Nombre de usuario",
+          "password": "Contraseña",
+          "site": "Sitio",
+          "site_name": "Nombre del sitio",
+          "teleport_prefix": "Rango o prefijo IP de Teleport",
+          "api_key": "Clave de la API de integración",
+          "verify_ssl": "Verificar el certificado SSL",
+          "scan_interval": "Intervalo de actualización en segundos",
+          "snmp_enabled": "Activar el sondeo de tráfico SNMP",
+          "snmp_host": "Host SNMP",
+          "snmp_community": "Comunidad SNMP",
+          "snmp_port": "Puerto SNMP",
+          "snmp_timeout": "Tiempo de espera de SNMP en segundos",
+          "wan1_rx_oid": "WAN1 RX OID",
+          "wan1_tx_oid": "WAN1 TX OID",
+          "wan2_rx_oid": "WAN2 RX OID",
+          "wan2_tx_oid": "WAN2 TX OID",
+          "webhook_enabled": "Activar el webhook WAN de Alarm Manager",
+          "webhook_local_only": "Aceptar solo solicitudes de webhook locales",
+          "teleport_client_matchers": "Patrones de clientes de Teleport",
+          "expected_wan_topology": "Topología WAN esperada"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Volver a autenticar UniFi Network Monitor",
+        "description": "No se ha podido completar la autenticación con tu UniFi OS Console. Introduce tus credenciales actuales. Se conservarán el resto de ajustes y entidades.",
+        "data": {
+          "username": "Nombre de usuario",
+          "password": "Contraseña"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No se ha podido conectar",
+      "invalid_auth": "Autenticación no válida",
+      "unknown": "Error inesperado"
+    },
+    "abort": {
+      "already_configured": "Este sitio UniFi ya está configurado",
+      "wrong_site": "Los ajustes actualizados no pertenecen al sitio UniFi configurado"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opciones de UniFi Network Monitor",
+        "description": "Ajustes opcionales. El rango de Teleport acepta CIDR, por ejemplo, 192.168.2.0/24, o un prefijo simple, por ejemplo, 192.168.2. Los ajustes SNMP opcionales se pueden usar para obtener contadores de tráfico WAN en tiempo real. El ID del webhook WAN se usa en /api/webhook/{webhook_id}. Si UniFi solo expone las sesiones de Teleport como clientes normales, añade aquí nombres, nombres de host, direcciones MAC o fragmentos de IP separados por comas.",
+        "data": {
+          "teleport_prefix": "Rango o prefijo IP de Teleport",
+          "api_key": "Clave de la API de integración",
+          "scan_interval": "Intervalo de actualización en segundos",
+          "snmp_enabled": "Activar el sondeo de tráfico SNMP",
+          "snmp_host": "Host SNMP",
+          "snmp_community": "Comunidad SNMP",
+          "snmp_port": "Puerto SNMP",
+          "snmp_timeout": "Tiempo de espera de SNMP en segundos",
+          "wan1_rx_oid": "WAN1 RX OID",
+          "wan1_tx_oid": "WAN1 TX OID",
+          "wan2_rx_oid": "WAN2 RX OID",
+          "wan2_tx_oid": "WAN2 TX OID",
+          "webhook_enabled": "Activar el webhook WAN de Alarm Manager",
+          "webhook_local_only": "Aceptar solo solicitudes de webhook locales",
+          "webhook_id": "ID del webhook WAN",
+          "teleport_client_matchers": "Patrones de clientes de Teleport",
+          "expected_wan_topology": "Topología WAN esperada"
+        }
+      }
+    }
+  }
+}
