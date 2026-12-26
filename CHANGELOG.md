@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3
+
+- Add Spanish and Basque translations for Home Assistant.
+
 ## 1.1.2
 
 - Fix webhook lifecycle handling on initial setup failures and reauthentication reloads.
